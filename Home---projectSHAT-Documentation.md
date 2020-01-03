@@ -1,3 +1,0 @@
-# projectSHAT Documentation
-
-### Protocol
